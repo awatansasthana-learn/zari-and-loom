@@ -1,0 +1,6 @@
+{
+  "name": "Zari & Loom — Matching Sets, Made for Her",
+  "description": "Luxury Indian ethnic clothing and matching accessories boutique. Thoughtfully paired kurti sets, palazzos, dupattas, earrings, and bangles crafted for every occasion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
